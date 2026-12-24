@@ -1,0 +1,86 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:19:27,748 [    INFO] Validating 54 files
+2026-12-24 14:19:37,449 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:37,785 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:38,161 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:38,263 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:38,657 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:38,712 [    INFO] [1/54] sub-b677-2/sub-b677-2_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:38,804 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:38,890 [    INFO] [2/54] sub-b677-2/sub-b677-2_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:38,989 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:39,182 [    INFO] [3/54] sub-b547-0/sub-b547-0_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:39,270 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:19:39,413 [    INFO] [4/54] sub-b547-0/sub-b547-0_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:39,706 [    INFO] [5/54] sub-b547-0/sub-b547-0_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:39,921 [    INFO] [6/54] sub-b659-6/sub-b659-6_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:40,068 [    INFO] [7/54] sub-b659-6/sub-b659-6_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:40,287 [    INFO] [8/54] sub-b659-5/sub-b659-5_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:41,646 [    INFO] [9/54] sub-b519-5/sub-b519-5_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:41,666 [    INFO] [10/54] sub-b659-5/sub-b659-5_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:41,981 [    INFO] [11/54] sub-b519-5/sub-b519-5_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:42,524 [    INFO] [12/54] sub-b677-7/sub-b677-7_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:43,114 [    INFO] [13/54] sub-b677-7/sub-b677-7_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:43,364 [    INFO] [14/54] sub-b519-8/sub-b519-8_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:43,673 [    INFO] [15/54] sub-b519-8/sub-b519-8_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:43,755 [    INFO] [16/54] sub-b534-3/sub-b534-3_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:45,012 [    INFO] [17/54] sub-b534-3/sub-b534-3_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:45,420 [    INFO] [18/54] sub-b553-4/sub-b553-4_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:45,577 [    INFO] [19/54] sub-b553-4/sub-b553-4_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:45,862 [    INFO] [20/54] sub-b614-4/sub-b614-4_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:46,363 [    INFO] [21/54] sub-b614-4/sub-b614-4_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:46,826 [    INFO] [22/54] sub-b614-4/sub-b614-4_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:47,247 [    INFO] [23/54] sub-b697-6/sub-b697-6_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:47,421 [    INFO] [24/54] sub-b614-4/sub-b614-4_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:48,421 [    INFO] [25/54] sub-b697-6/sub-b697-6_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:49,075 [    INFO] [26/54] sub-b640-3/sub-b640-3_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:49,140 [    INFO] [27/54] sub-b640-3/sub-b640-3_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:49,294 [    INFO] [28/54] sub-b519-7/sub-b519-7_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:49,723 [    INFO] [29/54] sub-b519-7/sub-b519-7_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:50,018 [    INFO] [30/54] sub-b640-0/sub-b640-0_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:50,702 [    INFO] [31/54] sub-b640-0/sub-b640-0_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:51,058 [    INFO] [32/54] sub-b640-0/sub-b640-0_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:52,224 [    INFO] [33/54] sub-b640-1/sub-b640-1_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:52,640 [    INFO] [34/54] sub-b640-1/sub-b640-1_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:53,089 [    INFO] [35/54] sub-b640-1/sub-b640-1_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:53,175 [    INFO] [36/54] sub-b640-1/sub-b640-1_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:53,592 [    INFO] [37/54] sub-b641-0/sub-b641-0_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:53,826 [    INFO] [38/54] sub-b641-0/sub-b641-0_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:54,371 [    INFO] [39/54] sub-b641-0/sub-b641-0_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:54,713 [    INFO] [40/54] sub-b534-2/sub-b534-2_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:55,365 [    INFO] [41/54] sub-b534-2/sub-b534-2_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:55,920 [    INFO] [42/54] sub-b519-6/sub-b519-6_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:56,461 [    INFO] [43/54] sub-b519-6/sub-b519-6_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:56,791 [    INFO] [44/54] sub-b697-0/sub-b697-0_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:57,159 [    INFO] [45/54] sub-b614-5/sub-b614-5_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:19:57,195 [    INFO] [46/54] sub-b697-0/sub-b697-0_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:57,614 [    INFO] [47/54] sub-b614-5/sub-b614-5_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:57,953 [    INFO] [48/54] sub-b614-5/sub-b614-5_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:58,638 [    INFO] [49/54] sub-b614-5/sub-b614-5_ses-GFAP_ophys.nwb: 2 issues
+2026-12-24 14:19:59,084 [    INFO] [50/54] sub-b535-1/sub-b535-1_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:19:59,587 [    INFO] [51/54] sub-b535-1/sub-b535-1_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:19:59,838 [    INFO] [52/54] sub-b641-3/sub-b641-3_ses-ASPA_ophys.nwb: 2 issues
+2026-12-24 14:20:00,094 [    INFO] [53/54] sub-b641-3/sub-b641-3_ses-NeuN_ophys.nwb: 2 issues
+2026-12-24 14:20:00,177 [    INFO] [54/54] sub-b641-3/sub-b641-3_ses-IBA1_ophys.nwb: 2 issues
+2026-12-24 14:20:01,514 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 162
+By severity:
+  WARNING: 108
+  INFO: 54
+By validator:
+  nwbinspector: 108
+  dandi: 54
+By standard:
+  N/A: 108
+  DANDI-LAYOUT: 54
+2026-12-24 14:20:01,515 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.19.25Z-3789.log
+2026-12-24 14:20:02,220 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.20.02Z-17154.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
